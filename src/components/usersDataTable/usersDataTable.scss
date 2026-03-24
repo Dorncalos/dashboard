@@ -1,0 +1,38 @@
+.usersDataTable {
+
+    .dataGrid{
+        background-color: white;
+        padding: 20px;
+        
+
+        .MuiDataGrid-mainContent{
+            width: 100%;
+            
+
+            
+        }
+
+        .avatar{
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .action{
+            display: flex;
+            gap: 10px;
+
+            .user{
+                color: rgb(10, 133, 63);
+                width: 20px;
+            }
+
+            .delete{
+                color: red;
+                width: 20px;
+                cursor: pointer;
+            }
+        }
+    }
+}

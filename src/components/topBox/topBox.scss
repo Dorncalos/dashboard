@@ -1,0 +1,45 @@
+.topBox{
+
+    h2{
+        margin-bottom: 20px;
+    }
+    .list{
+
+        .item{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 30px;
+            .user{
+                display: flex;
+                gap: 20px;
+
+                img{
+                    height: 40px;
+                    width: 40px;
+                    object-fit: cover;
+                    border-radius: 50%;
+                }
+
+                .texts{
+                    display: flex;
+                    flex-direction: column;
+                    gap: 5px;
+
+                    .name{
+                        font-size: 14px;
+                        font-weight: 500;
+                    }
+
+                    .email{
+                        font-size: 12px;
+                    }
+                }
+            }
+
+            .amount{
+                font-weight: 500;
+            }
+        }
+    }
+}
