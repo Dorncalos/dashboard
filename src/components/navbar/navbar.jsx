@@ -18,11 +18,11 @@ const Navbar = () => {
         <div className="icon"><AiOutlineAppstore/></div>
         <div className="icon"><IoMdExpand/></div>
         <div className="notification">
-          <div className="icon"><IoNotificationsOutline/></div>
+          <div className="not-icon"><IoNotificationsOutline/></div>
           <span className="count">7</span>
         </div>
         <div className="user">
-          <div className="icon"><LuUser/></div>
+          <div className="user-icon"><LuUser/></div>
         </div>
         <div className="settings">
           <div className="icon"><MdOutlineSettings/></div>

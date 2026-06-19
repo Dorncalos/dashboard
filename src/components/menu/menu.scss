@@ -1,3 +1,5 @@
+@import "../../responsive.scss";
+
 .menu{
     margin-left: 0;
     display: flex;
@@ -13,7 +15,11 @@
         .title{
             font-size: 12px;
             font-weight: 200;
-            color: var(--grey-400)
+            color: var(--grey-400);
+
+            @include lg {
+                display: none;
+            }
         }
 
         .listItem{
@@ -32,6 +38,10 @@
                 text-decoration: none;
                 color: var(--white);
                 font-size: 14px;
+
+                @include lg {
+                    display: none;
+                    }
             }
 
             .icon{

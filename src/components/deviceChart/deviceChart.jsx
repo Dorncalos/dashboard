@@ -12,7 +12,7 @@ const data=[
 const DeviceChartBox = () => {
   return (
     <div className="deviceChartBox">
-      <h1>Leads By Source</h1>
+      <h2>Leads By Source</h2>
       <div className="chart">
         <ResponsiveContainer width="99%" height={300}>
             <PieChart>

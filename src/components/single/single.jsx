@@ -2,88 +2,33 @@ import { Legend, Line, LineChart, Tooltip, XAxis, YAxis } from "recharts"
 import "./single.scss"
 import { RechartsDevtools } from "@recharts/devtools"
 
-const Single = () => {
-
-    const data = [
-    {
-        name: 'Page A',
-        uv: 4000,
-        pv: 2400,
-        amt: 2400,
-    },
-    {
-        name: 'Page B',
-        uv: 3000,
-        pv: 1398,
-        amt: 2210,
-    },
-    {
-        name: 'Page C',
-        uv: 2000,
-        pv: 9800,
-        amt: 2290,
-    },
-    {
-        name: 'Page D',
-        uv: 2780,
-        pv: 3908,
-        amt: 2000,
-    },
-    {
-        name: 'Page E',
-        uv: 1890,
-        pv: 4800,
-        amt: 2181,
-    },
-    {
-        name: 'Page F',
-        uv: 2390,
-        pv: 3800,
-        amt: 2500,
-    },
-    {
-        name: 'Page G',
-        uv: 3490,
-        pv: 4300,
-        amt: 2100,
-    },
-    ];
+const Single = (props) => {
 
   return (
     <div className="single">
         <div className="view">
             <div className="info">
                 <div className="topInfo">
-                    <img src="https://randomuser.me/api/portraits/men/38.jpg" alt="" />
-                    <h2>Don Carlos</h2>
+                    {props.image && <img src={props.image} alt="" />}
+                    <h2>{props.title}</h2>
                     <button>Update</button>
                 </div>
                 <div className="details">
-                    <div className="item">
-                        <span className="itemTitle">Username:</span>
-                        <span className="itemValue">Don Carlos</span>
-                    </div>
-                    <div className="item">
-                        <span className="itemTitle">Username:</span>
-                        <span className="itemValue">Don Carlos</span>
-                    </div>
-                    <div className="item">
-                        <span className="itemTitle">Username:</span>
-                        <span className="itemValue">Don Carlos</span>
-                    </div>
-                    <div className="item">
-                        <span className="itemTitle">Username:</span>
-                        <span className="itemValue">Don Carlos</span>
-                    </div>
+                    {Object.entries(props.info).map((item) => (
+                        <div className="item" key={item[0]}>
+                            <span className="itemTitle">{item[0]}:</span>
+                            <span className="itemValue">{item[1]}</span>
+                        </div>
+                    ))
+}
                 </div>
             </div>
             <hr />
-            <div className="chart">
-
+            { props.chart && <div className="chart">
                 <LineChart
                     style={{ width: '100%', maxWidth: '700px', height: '100%', maxHeight: '70vh', aspectRatio: 1.618 }}
                     responsive
-                    data={data}
+                    data={props.chart.data}
                     margin={{
                         top: 5,
                         right: 0,
@@ -103,69 +48,33 @@ const Single = () => {
                         }}
                     />
                     <Legend />
-                    <Line
-                        type="monotone"
-                        dataKey="pv"
-                        stroke="#82ca9d"
-                        dot={{
-                        fill: "#82ca9d",
-                        }}
-                        activeDot={{ r: 8, stroke: "#8884d8" }}
-                    />
-                    <Line
-                        type="monotone"
-                        dataKey="uv"
-                        stroke="#ffc658"
-                        dot={{
-                        fill: "#ffc658",
-                        }}
-                        activeDot={{ stroke: "#8884d8" }}
-                    />
+                    {props.chart.dataKeys.map((dataKey) => (
+                        <Line
+                            type="monotone"
+                            dataKey={dataKey.name}
+                            stroke={dataKey.color}
+                            dot={{
+                            fill: `${dataKey.color}`,
+                            }}
+                            activeDot={{ stroke: "#8884d8" }}
+                        />
+                    ))}
                     <RechartsDevtools />
                 </LineChart>
-
-            </div>
+            </div>}
         </div>
         <div className="activities">
-            <h2>Lates Activities</h2>
-            <ul>
-                <li>
-                    <div>
-                        <p>Don Carlos ordered a Mahogany dinning table</p>
-                        <span>3 days ago</span>
-                    </div> 
-                </li>
-                <li>
-                    <div>
-                        <p>Don Carlos ordered a Mahogany dinning table</p>
-                        <span>3 days ago</span>
-                    </div> 
-                </li>
-                <li>
-                    <div>
-                        <p>Don Carlos ordered a Mahogany dinning table</p>
-                        <span>3 days ago</span>
-                    </div> 
-                </li>
-                <li>
-                    <div>
-                        <p>Don Carlos ordered a Mahogany dinning table</p>
-                        <span>3 days ago</span>
-                    </div> 
-                </li>
-                <li>
-                    <div>
-                        <p>Don Carlos ordered a Mahogany dinning table</p>
-                        <span>3 days ago</span>
-                    </div> 
-                </li>
-                <li>
-                    <div>
-                        <p>Don Carlos ordered a Mahogany dinning table</p>
-                        <span>3 days ago</span>
-                    </div> 
-                </li>
-            </ul>
+            <h2>Latest Activities</h2>
+            {props.activities && <ul>
+                {props.activities.map((activity) => (
+                    <li>
+                        <div>
+                            <p>{activity.text}</p>
+                            <span>{activity.time}</span>
+                        </div> 
+                    </li>
+                ))}
+            </ul>}
         </div>
     </div>
   )

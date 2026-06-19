@@ -1,3 +1,5 @@
+@import "./responsive.scss";
+
 .active{
     /*border-bottom: 3px solid #0b5ed7;*/
     font-weight: bold;
@@ -51,11 +53,14 @@ body{
     .con{
         display: flex;
 
-
         .menuContainer{
             width: 180px;
             padding: 5px 20px;
             border-right: 2px solid var(--grey-300);
+
+            @include lg {
+                width: max-content;
+            }
         }
 
         .contentContainer{

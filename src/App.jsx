@@ -1,4 +1,4 @@
-import './App.css'
+import './App.scss'
 import "bootstrap/dist/css/bootstrap.min.css"
 import "bootstrap/dist/js/bootstrap"
 import {BrowserRouter as Router,Routes, Route, Outlet} from 'react-router-dom'

@@ -49,7 +49,7 @@ const data = [
 const RevenueChartBox = () => {
   return (
     <div className="revenueChartBox">
-      <h1>Revenue Analytics</h1>
+      <h2>Revenue Analytics</h2>
       <div className="chart">
         <ResponsiveContainer width="99%" height="100%">
             <AreaChart

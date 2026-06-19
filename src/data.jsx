@@ -114,13 +114,13 @@ export const menu = [
                 id: 1,
                 title: "Charts",
                 icon: BsBarChart,
-                link: "/charts"
+                link: "/"
             },
             {
                 id: 2,
                 title: "Logs",
                 icon: RiBloggerLine,
-                link: "/logs"
+                link: "/"
             }
         ]
     },
@@ -645,4 +645,160 @@ export const products = [
     "createdAt": "18.07.2026"
   }
 ]
+
+export const singleUser = {
+    id: 1,
+    title: "Don Carlos",
+    image: "https://randomuser.me/api/portraits/men/64.jpg",
+    info: {
+        username: "Javada",
+        fullname: "Don carlos",
+        email: "doncarlos@gmail.com",
+        phone: "543 900 654",
+        status: "Verified"
+    },
+     chart:{
+        dataKeys:[
+            {name: "visits", color: "#82ca9d"},
+            {name: "orders", color: "#8884d8"},
+        ],
+        data: [
+            {
+                name: "Sun",
+                visits: 4290,
+                orders: 3782
+            },
+            {
+                name: "Mon",
+                visits: 2800,
+                orders: 2760
+            },
+            {
+                name: "Tue",
+                visits: 5800,
+                orders: 3760
+            },
+            {
+                name: "Wed",
+                visits: 6320,
+                orders: 3411
+            },
+            {
+                name: "Thu",
+                visits: 2700,
+                orders: 2140
+            },
+            {
+                name: "Fri",
+                visits: 5000,
+                orders: 4620
+            },
+            {
+                name: "Sat",
+                visits: 3728,
+                orders: 3459
+            }
+        ]
+    },
+    activities: [
+        {
+            text: "Don Carlos Purchased a 94 inch Smart TV ",
+            time: "3 days ago"
+        },
+        {
+            text: "Don Carlos Purchased a Samsung Galaxy S24 Ultra ",
+            time: "2 days ago"
+        },
+        {
+            text: "Don Carlos returned New AI Smart Watch ",
+            time: "1 week ago"
+        },
+        {
+            text: "Don Carlos reordered a 94 inch Smart TV ",
+            time: "10 days ago"
+        },
+        {
+            text: "Don Carlos shipped brand new Mercedes S 450 ",
+            time: "1 day ago"
+        },
+    ]
+}
+
+export const singleProduct = {
+    id: 1,
+    title: "Play Station 5 digital edition",
+    image: "https://fakestoreapi.com/img/61pHAEJ4NML._AC_UX679_t.png",
+    info: {
+        productId: "UXafr44vjccRTW620KZ12",
+        color: "white",
+        price: "6582.99",
+        producer: "Sony",
+        export: "China"
+    },
+    chart:{
+        dataKeys:[
+            {name: "visits", color: "#82ca9d"},
+            {name: "orders", color: "#8884d8"},
+        ],
+        data: [
+            {
+                name: "Sun",
+                visits: 4290,
+                orders: 3782
+            },
+            {
+                name: "Mon",
+                visits: 2800,
+                orders: 2760
+            },
+            {
+                name: "Tue",
+                visits: 5800,
+                orders: 3760
+            },
+            {
+                name: "Wed",
+                visits: 6320,
+                orders: 3411
+            },
+            {
+                name: "Thu",
+                visits: 2700,
+                orders: 2140
+            },
+            {
+                name: "Fri",
+                visits: 5000,
+                orders: 4620
+            },
+            {
+                name: "Sat",
+                visits: 3728,
+                orders: 3459
+            }
+        ]
+    },
+    activities: [
+        {
+            text: "Don Carlos Purchased a 94 inch Smart TV ",
+            time: "3 days ago"
+        },
+        {
+            text: "Don Carlos Purchased a Samsung Galaxy S24 Ultra ",
+            time: "2 days ago"
+        },
+        {
+            text: "Don Carlos returned New AI Smart Watch ",
+            time: "1 week ago"
+        },
+        {
+            text: "Don Carlos reordered a 94 inch Smart TV ",
+            time: "10 days ago"
+        },
+        {
+            text: "Don Carlos shipped brand new Mercedes S 450 ",
+            time: "1 day ago"
+        },
+    ]
+}
 
